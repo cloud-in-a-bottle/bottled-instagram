@@ -62,7 +62,7 @@ func run(log zerolog.Logger) error {
 	}
 	handler, err := web.New(web.Options{
 		Config: cfg, Service: svc, Store: st, Files: fs, Broker: broker, Branding: instagram.Branding, Static: static.FS,
-		Log: log,
+		Log: log, Messaging: &instagram.Messaging,
 	})
 	if err != nil {
 		return err
