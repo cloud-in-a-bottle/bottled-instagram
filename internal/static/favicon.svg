@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- A bottle (neck, cork, rounded body) holding a camera-like rounded square. Chunky shapes read at 16px. -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#f9a33a"/>
+      <stop offset="0.5" stop-color="#e1306c"/>
+      <stop offset="1" stop-color="#7b3fe4"/>
+    </linearGradient>
+  </defs>
+  <rect x="25" y="2" width="14" height="7" rx="2" fill="#a86b32"/>
+  <path d="M23 9h18v8c0 2 2 3 5 4.5C52 24 56 28 56 35v19a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8V35c0-7 4-11 10-13.5 3-1.5 5-2.5 5-4.5z" fill="url(#g)"/>
+  <rect x="17" y="29" width="30" height="27" rx="8" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="32" cy="42.5" r="6.5" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="40.5" cy="35" r="2" fill="#ffffff"/>
+</svg>
