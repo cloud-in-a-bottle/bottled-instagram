@@ -37,8 +37,7 @@ UI; see its README. This repo has what's specific to Instagram:
 
 - `internal/instagram/`: the connector and its settings (`connector.go`: the quietest history and inbox settings, and
   on-demand older history) and the UI's branding and help texts (`branding.go`).
-- `core/` is a copy of bottled-bridge-core at the commit in `core/COMMIT`, which `go.mod` uses in place of the
-  module: the core's repo is private, and the container build can't download it. `just sync-core <ref>` updates it.
+- bottled-bridge-core is an ordinary Go module dependency; `just update-core <ref>` moves to a pushed commit.
 
 Everything bridgev2 and the connector keep for themselves (the Instagram session, ID mappings, history cursors) is in
 the separate `bridge` sqlite database. Losing it means logging in again, and messages already stored would be fetched
